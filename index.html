@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Bili.com | Trusted Online Shopping</title>
+
+    <link rel="icon" type="image/jpeg" href="assets/images/bili-logo.jpeg">
+    <link rel="shortcut icon" type="image/jpeg" href="assets/images/bili-logo.jpeg">
+    <link rel="apple-touch-icon" href="assets/images/bili-logo.jpeg">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Basic -->
+    <meta name="description" content="Bili.com - Trusted online shopping for fashion, shoes, bags, watches, gadgets, beauty products and daily essentials.">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/desktop.css" media="screen and (min-width: 769px)">
+    <link rel="stylesheet" href="assets/css/mobile.css" media="screen and (max-width: 768px)">
+</head>
+
+<body>
+
+<!-- =========================
+     LOADER
+========================= -->
+<div id="loader" class="loader">
+    <div class="loader-ring"></div>
+    <h3>Bili<span>.com</span></h3>
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+<header class="site-header">
+
+    <a href="#home" class="brand">
+
+        <!-- Logo image -->
+        <div class="brand-logo">
+            <img src="assets/images/bili-logo.jpeg" alt="Bili.com Logo">
+        </div>
+
+        <!-- Optional text logo fallback -->
+        <h2>Bili<span>.com</span></h2>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#why">Why Bili</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <button class="theme-btn" id="themeToggleBtn" type="button" title="Toggle theme">
+            <i class="fa-solid fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button class="cart-btn" id="openCartBtn" type="button" title="Open cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="hamburger-btn" id="hamburgerBtn" type="button" title="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+<section class="hero" id="home">
+
+    <div class="hero-bg-orb orb-one"></div>
+    <div class="hero-bg-orb orb-two"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-badge">
+            <i class="fa-solid fa-fire"></i>
+            Smart Online Shopping Experience
+        </div>
+
+        <h1>
+            Shop Everything <br>
+            <span>In One Place</span>
+        </h1>
+
+        <p>
+            Fashion, shoes, bags, watches, gadgets, beauty items and daily essentials —
+            order easily with reliable support and smooth doorstep delivery.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#products" class="primary-btn">
+                Explore Products
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <button class="secondary-btn" id="scrollCategoryBtn" type="button">
+                View Categories
+            </button>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <h3>Easy</h3>
+                <span>Ordering</span>
+            </div>
+
+            <div>
+                <h3>Fresh</h3>
+                <span>Products</span>
+            </div>
+
+            <div>
+                <h3>Trusted</h3>
+                <span>Support</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- New product orbit visual -->
+    <div class="hero-visual">
+
+        <div class="hero-showcase">
+
+            <div class="showcase-glow"></div>
+
+            <div class="showcase-center">
+                <div class="showcase-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+
+                <h3>Bili Picks</h3>
+
+                <p>
+                    Fresh products update directly from Bili admin dashboard.
+                </p>
+
+                <div class="showcase-mini-stats">
+                    <span>
+                        <i class="fa-solid fa-box"></i>
+                        Products
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-layer-group"></i>
+                        Categories
+                    </span>
+                </div>
+            </div>
+
+            <div class="orbit-card orbit-fashion">
+                <i class="fa-solid fa-shirt"></i>
+                <span>Fashion</span>
+            </div>
+
+            <div class="orbit-card orbit-shoes">
+                <i class="fa-solid fa-shoe-prints"></i>
+                <span>Shoes</span>
+            </div>
+
+            <div class="orbit-card orbit-bags">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>Bags</span>
+            </div>
+
+            <div class="orbit-card orbit-gadgets">
+                <i class="fa-solid fa-mobile-screen"></i>
+                <span>Gadgets</span>
+            </div>
+
+            <div class="orbit-card orbit-beauty">
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+                <span>Beauty</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CATEGORIES
+========================= -->
+<section class="section" id="categories">
+
+    <div class="section-header">
+        <div>
+            <span class="section-tag">Categories</span>
+            <h2>Browse by Category</h2>
+        </div>
+
+        <p>
+            Categories are loaded dynamically from Bili admin dashboard.
+        </p>
+    </div>
+
+    <div class="category-bar" id="categoryBar">
+        <button class="category-pill active" data-id="all" type="button">
+            <i class="fa-solid fa-border-all"></i>
+            All
+        </button>
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PRODUCTS
+========================= -->
+<section class="section products-section" id="products">
+
+    <div class="section-header">
+        <div>
+            <span class="section-tag">Products</span>
+            <h2>Latest Products</h2>
+        </div>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="searchInput" placeholder="Search products...">
+        </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+        <!-- Product cards will render from app.js -->
+    </div>
+
+    <div class="empty-state d-none" id="emptyState">
+        <div>
+            <i class="fa-solid fa-box-open"></i>
+            <h3>No products found</h3>
+            <p>Try another category or search keyword.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- =========================
+     WHY CHOOSE BILI
+========================= -->
+<section class="why-section" id="why">
+
+    <div class="section-header center">
+        <span class="section-tag">Why Choose Bili</span>
+        <h2>Simple, Fast & Reliable</h2>
+        <p>
+            A smooth shopping experience for everyday customers.
+        </p>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <i class="fa-solid fa-cart-plus"></i>
+            <h3>Easy Order</h3>
+            <p>
+                Select product, add to cart or buy instantly with a simple order form.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Reliable Support</h3>
+            <p>
+                Get support for product details, order confirmation and delivery updates.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3>Smooth Delivery</h3>
+            <p>
+                Order online and receive your selected items with a smooth delivery process.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CART DRAWER
+========================= -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h3>Your Cart</h3>
+
+        <button id="closeCartBtn" type="button">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <!-- Cart items render from JS -->
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <strong>৳ <span id="cartTotal">0</span></strong>
+        </div>
+
+        <button class="checkout-btn" id="openCheckoutBtn" type="button">
+            Checkout
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+
+</aside>
+
+
+<!-- =========================
+     PRODUCT DETAILS MODAL
+========================= -->
+<div class="modal-overlay product-details-overlay" id="productDetailsModal">
+
+    <div class="product-details-modal">
+
+        <button class="modal-close" id="closeProductDetailsBtn" type="button">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="product-details-grid">
+
+            <div class="product-details-image">
+                <img id="detailsImage" src="" alt="Product Image">
+            </div>
+
+            <div class="product-details-content">
+
+                <span class="details-category" id="detailsCategory">Category</span>
+
+                <h2 id="detailsName">Product Name</h2>
+
+                <div class="details-price">
+                    ৳ <span id="detailsPrice">0</span>
+                </div>
+
+                <div class="details-info-list">
+
+                    <div>
+                        <i class="fa-solid fa-barcode"></i>
+                        <span>Code:</span>
+                        <strong id="detailsCode">-</strong>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-box"></i>
+                        <span>Stock:</span>
+                        <strong id="detailsStock">-</strong>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-ruler-combined"></i>
+                        <span>Size:</span>
+                        <strong id="detailsSize">-</strong>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-palette"></i>
+                        <span>Color:</span>
+                        <strong id="detailsColor">-</strong>
+                    </div>
+
+                </div>
+
+                <div class="details-description">
+                    <h4>Product Details</h4>
+                    <p id="detailsDescription">
+                        Product details will appear here.
+                    </p>
+                </div>
+
+                <div class="details-actions">
+                    <button class="details-cart-btn" id="detailsAddCartBtn" type="button">
+                        <i class="fa-solid fa-cart-plus"></i>
+                        Add to Cart
+                    </button>
+
+                    <button class="details-buy-btn" id="detailsBuyNowBtn" type="button">
+                        <i class="fa-solid fa-bolt"></i>
+                        Buy Now
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     CHECKOUT MODAL
+========================= -->
+<div class="modal-overlay" id="checkoutModal">
+
+    <div class="checkout-modal order-form-premium">
+
+        <button class="modal-close" id="closeCheckoutBtn" type="button" aria-label="Close checkout">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="checkout-top">
+            <div class="checkout-badge">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+
+            <div>
+                <h2>Place Your Order</h2>
+                <p>Fill your delivery details. Review your order before final confirmation.</p>
+            </div>
+        </div>
+
+        <form id="checkoutForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="customerName">
+                        <i class="fa-solid fa-user"></i>
+                        Full Name
+                    </label>
+
+                    <div class="field-shell">
+                        <input type="text" id="customerName" placeholder="Enter your name">
+                    </div>
+
+                    <small id="customerNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">
+                        <i class="fa-solid fa-phone"></i>
+                        Phone Number
+                    </label>
+
+                    <div class="field-shell">
+                        <input type="text" id="customerPhone" placeholder="01XXXXXXXXX">
+                    </div>
+
+                    <small id="customerPhoneError"></small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="deliveryArea">
+                        <i class="fa-solid fa-truck-fast"></i>
+                        Delivery Area
+                    </label>
+
+                    <div class="field-shell select-shell">
+                        <select id="deliveryArea">
+                            <option value="70">Inside Dhaka - ৳70</option>
+                            <option value="130">Outside Dhaka - ৳130</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerDistrict">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        District
+                    </label>
+
+                    <div class="field-shell searchable-district-shell">
+
+                        <input 
+                            type="text"
+                            id="customerDistrictSearch"
+                            placeholder="Search district"
+                            autocomplete="off"
+                            readonly>
+
+                        <input 
+                            type="hidden"
+                            id="customerDistrict"
+                            value="">
+
+                        <button class="district-clear-btn" id="districtClearBtn" type="button">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+
+                        <div class="district-dropdown" id="districtDropdown">
+                            <!-- JS render -->
+                        </div>
+
+                    </div>
+
+                    <small id="customerDistrictError"></small>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="customerArea">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                        Area / Thana
+                    </label>
+
+                    <div class="field-shell">
+                        <input type="text" id="customerArea" placeholder="Example: Dhanmondi">
+                    </div>
+
+                    <small id="customerAreaError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="paymentMethod">
+                        <i class="fa-solid fa-wallet"></i>
+                        Payment Method
+                    </label>
+
+                    <div class="field-shell select-shell">
+                        <select id="paymentMethod">
+                            <option value="Cash on Delivery">Cash on Delivery</option>
+                            <option value="bKash Manual">bKash Manual</option>
+                            <option value="Nagad Manual">Nagad Manual</option>
+                            <option value="Rocket Manual">Rocket Manual</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-row address-mini-row">
+                <div class="form-group">
+                    <label for="customerRoad">
+                        <i class="fa-solid fa-road"></i>
+                        Road No
+                    </label>
+
+                    <div class="field-shell">
+                        <input type="text" id="customerRoad" placeholder="Road no">
+                    </div>
+
+                    <small id="customerRoadError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerHouse">
+                        <i class="fa-solid fa-house"></i>
+                        House No
+                    </label>
+
+                    <div class="field-shell">
+                        <input type="text" id="customerHouse" placeholder="House no">
+                    </div>
+
+                    <small id="customerHouseError"></small>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="customerAddress">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Full Address
+                </label>
+
+                <div class="field-shell readonly-address-shell">
+                    <textarea 
+                        id="customerAddress" 
+                        placeholder="Address will be generated automatically"
+                        readonly></textarea>
+                </div>
+
+                <small id="customerAddressError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="orderNote">
+                    <i class="fa-solid fa-note-sticky"></i>
+                    Order Note
+                </label>
+
+                <div class="field-shell">
+                    <textarea id="orderNote" placeholder="Any instruction? It's Optional"></textarea>
+                </div>
+            </div>
+
+            <div class="checkout-summary-box">
+                <div>
+                    <span>Items Total</span>
+                    <strong>৳ <span id="checkoutItemsTotal">0</span></strong>
+                </div>
+
+                <div>
+                    <span>Delivery Charge</span>
+                    <strong>৳ <span id="checkoutDeliveryCharge">0</span></strong>
+                </div>
+
+                <div class="grand-total">
+                    <span>Grand Total</span>
+                    <strong>৳ <span id="checkoutGrandTotal">0</span></strong>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-order-btn animated-confirm-btn" id="submitOrderBtn">
+                <span>Review Order</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     ORDER CONFIRMATION MODAL
+========================= -->
+<div class="modal-overlay" id="orderConfirmModal">
+
+    <div class="order-confirm-modal">
+
+        <button class="modal-close" id="closeConfirmBtn" type="button" aria-label="Close confirmation">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="confirm-head">
+            <div class="confirm-icon">
+                <i class="fa-solid fa-receipt"></i>
+            </div>
+
+            <div>
+                <h2>Confirm Your Order</h2>
+                <p>
+                    Please check your products, address and payment details before final confirmation.
+                </p>
+            </div>
+        </div>
+
+        <div class="confirm-content">
+
+            <!-- ORDER ITEMS -->
+            <div class="confirm-section">
+                <h4>
+                    <i class="fa-solid fa-box-open"></i>
+                    Order Items
+                </h4>
+
+                <div class="confirm-items" id="confirmItems">
+                    <!-- JS render -->
+                </div>
+            </div>
+
+            <!-- CUSTOMER DETAILS -->
+            <div class="confirm-section">
+                <h4>
+                    <i class="fa-solid fa-user-check"></i>
+                    Customer Details
+                </h4>
+
+                <div class="confirm-info">
+
+                    <div>
+                        <span>Name</span>
+                        <strong id="confirmName">-</strong>
+                    </div>
+
+                    <div>
+                        <span>Phone</span>
+                        <strong id="confirmPhone">-</strong>
+                    </div>
+
+                    <div>
+                        <span>Delivery Area</span>
+                        <strong id="confirmDeliveryArea">-</strong>
+                    </div>
+
+                    <div>
+                        <span>District</span>
+                        <strong id="confirmDistrict">-</strong>
+                    </div>
+
+                    <div class="confirm-address-row">
+                        <span>Address</span>
+                        <strong id="confirmAddress">-</strong>
+                    </div>
+
+                    <div>
+                        <span>Payment</span>
+                        <strong id="confirmPayment">-</strong>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- PAYMENT SUMMARY -->
+            <div class="confirm-section payment-summary-card">
+                <h4>
+                    <i class="fa-solid fa-money-check-dollar"></i>
+                    Payment Summary
+                </h4>
+
+                <div class="confirm-total-row">
+                    <span>Items Total</span>
+                    <strong>৳ <span id="confirmItemsTotal">0</span></strong>
+                </div>
+
+                <div class="confirm-total-row">
+                    <span>Delivery Charge</span>
+                    <strong>৳ <span id="confirmDeliveryCharge">0</span></strong>
+                </div>
+
+                <div class="confirm-total-row grand">
+                    <span>Grand Total</span>
+                    <strong>৳ <span id="confirmGrandTotal">0</span></strong>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="confirm-actions">
+
+            <button class="confirm-no-btn" id="cancelFinalOrderBtn" type="button">
+                <i class="fa-solid fa-pen"></i>
+                No, Edit
+            </button>
+
+            <button class="confirm-yes-btn animated-confirm-btn" id="confirmFinalOrderBtn" type="button">
+                <span>Yes, Confirm Order</span>
+                <i class="fa-solid fa-check"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- =========================
+     THANK YOU MODAL
+========================= -->
+<div class="modal-overlay" id="thankYouModal">
+
+    <div class="thank-you-modal">
+
+        <div class="thank-you-icon">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h2>Thanks for ordering!</h2>
+
+        <p>
+            Your order has been received successfully. Our team will contact you soon for confirmation.
+        </p>
+
+        <div class="thank-you-code">
+            <span>Order Code</span>
+            <strong id="thankYouOrderCode">Pending</strong>
+        </div>
+
+        <button class="thank-you-btn" id="closeThankYouBtn" type="button">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     TOAST
+========================= -->
+<div class="toast" id="toast"></div>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+<footer class="footer" id="contact">
+
+    <h2>Bili<span>.com</span></h2>
+
+    <p>
+        Trusted online shopping for fashion, shoes, bags, watches, gadgets, accessories and daily essentials.
+    </p>
+
+    <div class="social-links">
+
+        <a href="https://wa.me/8801858937859" target="_blank" class="social-link whatsapp" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.facebook.com/bilidotcom" target="_blank" class="social-link facebook" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="https://www.instagram.com/bilidotcom" target="_blank" class="social-link instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- Main JS -->
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
